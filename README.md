@@ -1,23 +1,24 @@
-💎 Cartier-Inspired Website
+# Cartier-Inspired Website
 
-A modern, responsive web application inspired by the timeless elegance of Cartier.
-This project focuses on delivering a premium user experience through clean design, smooth interactions, and high-performance frontend architecture.
+A modern website inspired by Cartier's elegant style and design.
 
-✨ Features
-Luxury-inspired UI with a minimalist and elegant design
-Fully responsive layout (mobile, tablet, desktop)
-Optimized performance using Next.js features
-Reusable and scalable component architecture
-Smooth animations and transitions
-Product showcase with detailed views
+This project was created to practice frontend development and build a clean, responsive website with a luxury look.
 
-🛠️ Tech Stack
-Framework: Next.js
-Language: TypeScript
-Styling: Tailwind CSS
+## Features
+- Clean and elegant design
+- Responsive layout for all devices
+- Smooth animations and transitions
+- Product showcase
+- Simple and reusable components
+- Fast performance with Next.js
 
-🎯 Purpose
+## Tech Stack
+- Next.js
+- TypeScript
+- Tailwind CSS
 
-This project was built to improve frontend development skills by recreating a real-world luxury brand experience, with a focus on performance, responsiveness, and modern web practices.
+## About the Project
 
-Live [Click](https://cartier-red.vercel.app/)
+This project was built to improve my frontend skills and practice creating modern websites with a focus on design, responsiveness, and performance.
+
+**Live:** [View Website](https://cartier-red.vercel.app/)
